@@ -1,0 +1,21 @@
+body {
+  margin: 0;
+  background-color: #f5f5f5;
+}
+
+/* fade-slide */
+/* 定义过渡动画的持续时间和作用属性 */
+.fade-slide-leave-active,
+.fade-slide-enter-active {
+  transition: all 0.3s;  /* 所有CSS属性变化均应用0.3秒的过渡效果 */
+}
+
+.fade-slide-enter-from {
+  transform: translateX(-30px);
+  opacity: 0;
+}
+
+.fade-slide-leave-to {
+  transform: translateX(30px);
+  opacity: 0;
+}
